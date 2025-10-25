@@ -1,6 +1,6 @@
 #include <Arduino.h>
 
-int i = 0;
+int i;
 
 void setup() {
   // put your setup code here, to run once:
